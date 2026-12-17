@@ -39,19 +39,6 @@ const farhan = {
 
 </div>
 
-## 📊 Statistik GitHub
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Junihoyy&theme=tokyonight" alt="Ringkasan aktivitas GitHub" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Junihoyy&theme=tokyonight" alt="Bahasa per repository" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Junihoyy&theme=tokyonight" alt="Statistik GitHub" />
-
-<img src="https://streak-stats.demolab.com?user=Junihoyy&theme=tokyonight&hide_border=true" alt="Streak kontribusi" />
-
-</div>
-
 ## 🐍 Kontribusi Saya
 
 <div align="center">
